@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+  <head>
+    <style>
+      body {
+        background-color: lightsteelblue;
+        font-family: Arial;
+        color: white;
+      }
+      p {
+        font-size: 18px;
+      }
+      input {
+        padding: 10px;
+        margin: 10px;
+        border-radius: 8px;
+        font-size: 16px;
+      }
+      button {
+        padding: 10px;
+        margin: 10px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Password Checker</h1>
+    <p>Enter the password below and click Check.</p>
+
+    <input type="password" id="userInput" placeholder="Enter password here" />
+
+    <button onclick="checkPassword()">Check</button>
+    <p id="result"></p>
+
+    <script>
+      function checkPassword() {
+        var entered = document.getElementById("userInput").value;
+
+        if (entered === "hello123") {
+          document.getElementById("result").innerHTML = "Correct! Welcome in.";
+        } else {
+          document.getElementById("result").innerHTML =
+            "Wrong password. Try again.";
+        }
+      }
+    </script>
+  </body>
+</html>
